@@ -1,0 +1,16 @@
+
+{
+  "appName": "Arriv'On",
+  "packageName": "com.aistudio.locationalarm.qkrmvx",
+  "latestVersion": "1.0.0",
+  "latestVersionCode": 1,
+  "minimumVersionCode": 1,
+  "forceUpdate": false,
+  "downloadUrl": "",
+  "releaseDate": "2026-12-05",
+  "releaseNotes": [
+    "Première version officielle d'Arriv'On",
+    "Suivi GPS et alarmes de destination",
+    "Optimisation des performances"
+  ]
+}
